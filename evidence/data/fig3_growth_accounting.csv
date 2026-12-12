@@ -1,0 +1,13 @@
+code,country,alpha,output_per_worker,capital_deepening,human_capital,tfp
+MEX,Mexico,0.629,-0.112,0.32,0.357,-0.789
+ARG,Argentina,0.547,0.089,0.416,0.37,-0.697
+BRA,Brazil,0.46,0.871,0.845,0.787,-0.761
+ZAF,South Africa,0.424,0.982,0.65,0.51,-0.178
+USA,United States,0.387,1.422,0.481,0.255,0.685
+FIN,Finland,0.383,2.073,0.962,0.471,0.64
+SGP,Singapore,0.565,2.856,2.243,0.589,0.025
+LKA,Sri Lanka,0.592,3.174,2.591,0.331,0.253
+IND,India,0.373,3.202,1.386,0.78,1.036
+IRL,Ireland,0.457,3.507,1.642,0.314,1.55
+KOR,Republic of Korea,0.488,4.641,2.818,0.663,1.16
+CHN,China,0.416,6.872,3.32,0.741,2.811
